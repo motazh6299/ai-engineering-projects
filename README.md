@@ -1,0 +1,9 @@
+# AI Engineering Projects
+
+My projects on the way to becoming an AI engineer, from my first Python program to AI apps. Each project has its own folder and README.
+
+| # | Project | What it does | Skills |
+|---|---------|--------------|--------|
+| 1 | [Expense Tracker](expense-tracker/) | Tracks your expenses in the terminal and saves them to a file | Python basics, functions, files, error handling |
+
+More projects are on the way.
