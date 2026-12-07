@@ -11,3 +11,4 @@ venv/
 
 # Personal data
 expense-tracker/expenses.txt
+weather-app/weather.db
