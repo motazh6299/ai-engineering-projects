@@ -1,0 +1,32 @@
+/* Colors and fonts: a letter on airmail paper, lying on a desk */
+:root {
+  --desk: #e6ebf0; /* cool blue-gray background */
+  --paper: #ffffff;
+  --ink: #1b2a4a; /* fountain-pen navy, for text */
+  --ink-soft: #55627a;
+  --line: #c9d2dc;
+  --airmail-red: #c8102e;
+  --airmail-blue: #1d4e89;
+
+  --letter-font: 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif;
+  --ui-font: Corbel, 'Gill Sans', 'Trebuchet MS', sans-serif;
+
+  font-family: var(--ui-font);
+  font-size: 17px;
+  line-height: 1.5;
+  color: var(--ink);
+  background: var(--desk);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+:focus-visible {
+  outline: 3px solid var(--airmail-blue);
+  outline-offset: 2px;
+}
